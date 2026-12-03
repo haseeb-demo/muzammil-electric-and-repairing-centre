@@ -1,0 +1,7 @@
+# Demo by H
+
+## LLM Resources
+
+- [Full Content](/muzammil-electric-and-repairing-centre/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](http://localhost/muzammil-electric-and-repairing-centre/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](http://localhost/muzammil-electric-and-repairing-centre/robots.txt): Crawler rules and permissions.
